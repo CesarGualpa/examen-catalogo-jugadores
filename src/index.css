@@ -1,3 +1,25 @@
+:root {
+  font-family:
+    Inter, Roboto, "Segoe UI", Arial, sans-serif;
+
+  color: #1e293b;
+  background-color: #f8fafc;
+
+  --color-principal: #0f172a;
+  --color-secundario: #2563eb;
+  --color-fondo: #f8fafc;
+  --color-texto: #1e293b;
+  --color-acento: #22c55e;
+
+  --color-blanco: #ffffff;
+  --color-gris: #64748b;
+  --color-borde: #e2e8f0;
+  --color-error: #dc2626;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
 * {
   box-sizing: border-box;
 }
@@ -9,7 +31,29 @@ html {
 body {
   margin: 0;
   min-width: 320px;
-  font-family: Arial, sans-serif;
+  min-height: 100vh;
+
+  color: var(--color-texto);
+  background-color: var(--color-fondo);
+}
+
+body,
+button,
+a {
+  font-family: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
 }
 
 img {
@@ -17,7 +61,25 @@ img {
   max-width: 100%;
 }
 
-button,
-a {
-  font-family: inherit;
+#root {
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.contenido-principal {
+  flex: 1;
+  width: 100%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }

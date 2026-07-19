@@ -1,1 +1,53 @@
-/* Los estilos finales se agregarán en el segundo commit. */
+.footer {
+  width: 100%;
+  padding: 30px 24px;
+
+  color: #cbd5e1;
+  background-color: var(--color-principal);
+
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.footer-contenido {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+}
+
+.footer strong {
+  color: var(--color-blanco);
+  font-size: 18px;
+}
+
+.footer p {
+  margin: 5px 0 0;
+  color: #94a3b8;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.footer-contenido > p {
+  margin: 0;
+  text-align: right;
+}
+
+@media (max-width: 650px) {
+  .footer {
+    padding: 26px 16px;
+  }
+
+  .footer-contenido {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .footer-contenido > p {
+    text-align: left;
+  }
+}
